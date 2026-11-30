@@ -68,4 +68,5 @@ __pycache__/
 .auto_fix_logs/
 
 # Claude Code local config
-.claude/
+.claude/*
+!.claude/skills/
