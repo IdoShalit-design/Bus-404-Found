@@ -1,0 +1,43 @@
+{
+  "stationId": "R16",
+  "stationName": "Times Sq-42 St",
+  "arrivals": [
+    {
+      "line": "W",
+      "direction": "N",
+      "directionLabel": "Queens-bound to Astoria",
+      "arrivalTime": "2026-11-30T18:58:10.000Z",
+      "minutesAway": 2,
+      "isAssigned": false,
+      "headsign": "Astoria-Ditmars Blvd"
+    },
+    {
+      "line": "R",
+      "direction": "S",
+      "directionLabel": "Brooklyn-bound to Bay Ridge",
+      "arrivalTime": "2026-11-30T18:58:30.000Z",
+      "minutesAway": 2,
+      "isAssigned": false,
+      "headsign": "Bay Ridge-95 St"
+    },
+    {
+      "line": "Q",
+      "direction": "S",
+      "directionLabel": "Brooklyn-bound to Coney Island",
+      "arrivalTime": "2026-11-30T18:58:56.000Z",
+      "minutesAway": 2,
+      "isAssigned": false,
+      "headsign": "Coney Island-Stillwell Av"
+    },
+    {
+      "line": "Q",
+      "direction": "N",
+      "directionLabel": "to 96 St",
+      "arrivalTime": "2026-11-30T18:59:41.000Z",
+      "minutesAway": 3,
+      "isAssigned": false,
+      "headsign": "96 St"
+    }
+  ],
+  "lastUpdated": "2026-11-30T18:55:32.046Z"
+}
